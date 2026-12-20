@@ -1,5 +1,5 @@
 // Offline cache for the installable copy. Same-origin GET only; nothing is sent anywhere.
-const CACHE = 'subkeep-ed62ea6ebbab';
+const CACHE = 'subkeep-96b1bb2f386e';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
